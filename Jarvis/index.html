@@ -1,1 +1,87 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>J.A.R.V.I.S PRO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <header>
+      <div class="logo">J.A.R.V.I.S</div>
+      <div class="status">
+        <span class="dot"></span>
+        SYSTEM ONLINE
+      </div>
+    </header>
+
+    <main>
+      <p class="version">PERSONAL AI ASSISTANT</p>
+      <h1>JARVIS <span>PRO</span></h1>
+      <p class="subtitle">Your Intelligent Voice Assistant</p>
+
+      <div class="reactor" id="reactor">
+        <div class="ring ring1"></div>
+        <div class="ring ring2"></div>
+        <div class="ring ring3"></div>
+        <div class="core">
+          <span>J</span>
+        </div>
+      </div>
+
+      <p id="statusText">Ready to assist you, Boss.</p>
+
+      <div class="controls">
+        <button id="micBtn" class="mic-btn">
+          🎙 START LISTENING
+        </button>
+
+        <button id="stopBtn" class="stop-btn">
+          ■ STOP
+        </button>
+      </div>
+
+      <div class="language">
+        <label for="language">VOICE LANGUAGE</label>
+        <select id="language">
+          <option value="en-IN">English</option>
+          <option value="te-IN">తెలుగు</option>
+        </select>
+      </div>
+
+      <section class="chat">
+        <h3>COMMAND CENTER</h3>
+
+        <div id="chatBox" class="chat-box">
+          <div class="message jarvis">
+            JARVIS: Good morning, Boss.
+            I am ready to assist you.
+          </div>
+        </div>
+
+        <div class="input-area">
+          <input
+            type="text"
+            id="userInput"
+            placeholder="Type your command..."
+          >
+          <button id="sendBtn">SEND</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      J.A.R.V.I.S PRO | STAGE 1
+      <br>
+      Designed for Android & PC
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
